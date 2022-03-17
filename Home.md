@@ -4,10 +4,10 @@ This wiki contains all information that you need to correctly use "sdymh", if yo
 Good luck in your studies :)
 
 ## Overview
-All packages are presented as "package name" + "classes from this package". \
+All modules are presented as "module name" + "classes from this module". \
 Note : all classes are simply accesible by : `sdymh.NameOfTheClass()`
 
-Packages : 
+**Modules :**
 - [Vectors]()
     - `Vector(name: name, x: int, y: int)`
 - ...
