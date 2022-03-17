@@ -8,6 +8,6 @@ All modules are presented as "module name" + "classes from this module". \
 Note : all classes are simply accesible by : `sdymh.NameOfTheClass()`
 
 **Modules :**
-- [Vectors]()
+- [Vectors](https://github.com/antoninhrlt/sdymh/wiki/Vectors)
     - `Vector(name: name, x: int, y: int)`
 - ...
