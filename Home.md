@@ -8,6 +8,13 @@ All modules are presented as "module name" + "classes from this module". \
 Note : all classes are simply accesible by : `sdymh.NameOfTheClass()`
 
 **Modules :**
+- [Plane geometry](https://github.com/antoninhrlt/sdymh/wiki/Plane-geometry)
+    - Point(x: float, y: float)
 - [Vectors](https://github.com/antoninhrlt/sdymh/wiki/Vectors)
-    - `Vector(name: name, x: int, y: int)`
+    - Vector(name: name, x: int, y: int)
 - ...
+
+**Functions :**
+- *thank_you()*
+- pythagore(a, b)
+- reciprocal_pythagore(a, b, c)
