@@ -10,6 +10,8 @@ Note : all classes are simply accesible by : `sdymh.NameOfTheClass()`
 **Modules :**
 - [Plane geometry](https://github.com/antoninhrlt/sdymh/wiki/Plane-geometry)
     - Point(x: float, y: float)
+- [Statistics](https://github.com/antoninhrlt/sdymh/wiki/Stats)
+- [Turtle integration](https://github.com/antoninhrlt/sdymh/wiki/Turtle)
 - [Vectors](https://github.com/antoninhrlt/sdymh/wiki/Vectors)
     - Vector(name: name, x: int, y: int)
 - ...
@@ -18,3 +20,6 @@ Note : all classes are simply accesible by : `sdymh.NameOfTheClass()`
 - *thank_you()*
 - pythagore(a, b)
 - reciprocal_pythagore(a, b, c)
+- mul_table(n, to=10, printing=True)
+- imc(weight, height)
+- is_multiple(x, y)
