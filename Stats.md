@@ -3,4 +3,4 @@
 ## Classes
 
 ## Functions
-- generate_headcount_table(values)
+- generate_frequency_table(values)
